@@ -15,7 +15,7 @@
 | 11 | [Chronal Charge](https://adventofcode.com/2018/day/11) | [Part 1](D11/PartA.cs) | [Part 2](D11/PartB.cs) |
 | 12 | [Subterranean Sustainability](https://adventofcode.com/2018/day/12) | [Part 1](D12/PartA.cs) | [Part 2](D12/PartB.cs) |
 | 13 | [Mine Cart Madness](https://adventofcode.com/2018/day/13) | [Part 1](D13/PartA.cs) | [Part 2](D13/PartB.cs) |
-| 14 | [???](https://adventofcode.com/2018/day/14) |  |  |
+| 14 | [Chocolate Charts](https://adventofcode.com/2018/day/14) | [Part 1](D14/PartA.cs) | [Part 2](D14/PartB.cs) |
 | 15 | [???](https://adventofcode.com/2018/day/15) |  |  |
 | 16 | [???](https://adventofcode.com/2018/day/16) |  |  |
 | 17 | [???](https://adventofcode.com/2018/day/17) |  |  |
