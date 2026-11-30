@@ -1,7 +1,6 @@
 using System.CommandLine;
-using System.CommandLine.Builder;
-using System.CommandLine.Parsing;
 using Artokai.AOC.CliTool.Handlers;
+using Artokai.AOC.CliTool.Utils;
 using Microsoft.Extensions.Configuration;
 
 namespace Artokai.AOC.CliTool;
@@ -12,26 +11,22 @@ public class Program
     {
         var configuration = LoadConfiguration();
         var rootCommand = BuildCommands(configuration);
-        var cmd = new CommandLineBuilder(rootCommand)
-            .UseSimpleErrorMessage()
-            .UseDefaults()
-            .Build();
-        return await cmd.InvokeAsync(args);
+        return await rootCommand.Parse(args).InvokeAsync();
     }
 
     private static Command BuildCommands(IConfiguration configuration)
     {
-        var yearOption = new Option<int>(
-            description: "The year of the Advent of Code event",
-            aliases: ["--year", "-y"],
-            getDefaultValue: () => DateTime.Now.Year
-        );
+        var yearOption = new Option<int>("--year", "-y")
+        {
+            Description = "The year of the Advent of Code event",
+            DefaultValueFactory = _ => DateTime.Now.Year
+        };
 
-        var dayOption = new Option<int>(
-            description: "The day of the Advent of Code event",
-            aliases: ["--day", "-d"],
-            getDefaultValue: () => DateTime.Now.Day
-        );
+        var dayOption = new Option<int>("--day", "-d")
+        {
+            Description = "The day of the Advent of Code event",
+            DefaultValueFactory = _ => DateTime.Now.Day
+        };
 
         // Init
         var initHandler = new InitHandler(configuration);
@@ -39,9 +34,9 @@ public class Program
             name: "init",
             description: "Initialize a new Advent of Code solution"
         );
-        initCommand.AddOption(yearOption);
-        initCommand.AddOption(dayOption);
-        initCommand.SetHandler(initHandler.InvokeAsync, yearOption, dayOption);
+        initCommand.Options.Add(yearOption);
+        initCommand.Options.Add(dayOption);
+        initCommand.SetAction(result => ExecuteAsync(() => initHandler.InvokeAsync(result.GetValue(yearOption), result.GetValue(dayOption))));
 
         // Fetch
         var fetchHandler = new FetchHandler(configuration);
@@ -49,9 +44,9 @@ public class Program
             name: "fetch",
             description: "(Re)fetch input data from adventofcode.com"
         );
-        fetchCommand.AddOption(yearOption);
-        fetchCommand.AddOption(dayOption);
-        fetchCommand.SetHandler(fetchHandler.InvokeAsync, yearOption, dayOption);
+        fetchCommand.Options.Add(yearOption);
+        fetchCommand.Options.Add(dayOption);
+        fetchCommand.SetAction(result => ExecuteAsync(() => fetchHandler.InvokeAsync(result.GetValue(yearOption), result.GetValue(dayOption))));
 
         // Solve
         var solveHandler = new SolveHandler(configuration);
@@ -59,9 +54,9 @@ public class Program
             name: "solve",
             description: "Solve the Advent of Code puzzle"
         );
-        solveCommand.AddOption(yearOption);
-        solveCommand.AddOption(dayOption);
-        solveCommand.SetHandler(solveHandler.InvokeAsync, yearOption, dayOption);
+        solveCommand.Options.Add(yearOption);
+        solveCommand.Options.Add(dayOption);
+        solveCommand.SetAction(result => ExecuteAsync(() => solveHandler.InvokeAsync(result.GetValue(yearOption), result.GetValue(dayOption))));
 
         // UpdateDocs
         var updateDocsHandler = new UpdateDocsHandler(configuration);
@@ -69,7 +64,11 @@ public class Program
             name: "updatedocs",
             description: "Update README files"
         );
-        updateDocsCommand.SetHandler(updateDocsHandler.Invoke);
+        updateDocsCommand.SetAction(_ => ExecuteAsync(() =>
+        {
+            updateDocsHandler.Invoke();
+            return Task.CompletedTask;
+        }));
 
         // Clean
         var cleanHandler = new CleanHandler();
@@ -77,17 +76,41 @@ public class Program
             name: "clean",
             description: "Clean dangling obj and bin directories"
         );
-        cleanCommand.SetHandler(cleanHandler.Invoke);
+        cleanCommand.SetAction(_ => ExecuteAsync(() =>
+        {
+            cleanHandler.Invoke();
+            return Task.CompletedTask;
+        }));
 
         // Root
         var rootCommand = new RootCommand("Advent of Code CLI Tool");
-        rootCommand.AddCommand(initCommand);
-        rootCommand.AddCommand(fetchCommand);
-        rootCommand.AddCommand(solveCommand);
-        rootCommand.AddCommand(updateDocsCommand);
-        rootCommand.AddCommand(cleanCommand);
+        rootCommand.Subcommands.Add(initCommand);
+        rootCommand.Subcommands.Add(fetchCommand);
+        rootCommand.Subcommands.Add(solveCommand);
+        rootCommand.Subcommands.Add(updateDocsCommand);
+        rootCommand.Subcommands.Add(cleanCommand);
 
         return rootCommand;
+    }
+
+    private static async Task<int> ExecuteAsync(Func<Task> action)
+    {
+        try
+        {
+            await action();
+            return 0;
+        }
+        catch (CliToolException ex)
+        {
+            if (!Console.IsOutputRedirected) { Console.ForegroundColor = ConsoleColor.Red; }
+            Console.Error.WriteLine($"Error: {ex.Message}");
+            if (!string.IsNullOrEmpty(ex.Description))
+            {
+                Console.Error.WriteLine(ex.Description);
+            }
+            if (!Console.IsOutputRedirected) { Console.ResetColor(); }
+            return ex.ReturnValue;
+        }
     }
 
     public static IConfiguration LoadConfiguration()
