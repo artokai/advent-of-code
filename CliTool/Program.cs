@@ -22,6 +22,11 @@ public class Program
             DefaultValueFactory = _ => DateTime.Now.Year
         };
 
+        var optionalYearOption = new Option<int?>("--year", "-y")
+        {
+            Description = "The year of the Advent of Code event"
+        };
+
         var dayOption = new Option<int>("--day", "-d")
         {
             Description = "The day of the Advent of Code event",
@@ -64,9 +69,10 @@ public class Program
             name: "updatedocs",
             description: "Update README files"
         );
-        updateDocsCommand.SetAction(_ => ExecuteAsync(() =>
+        updateDocsCommand.Options.Add(optionalYearOption);
+        updateDocsCommand.SetAction(result => ExecuteAsync(() =>
         {
-            updateDocsHandler.Invoke();
+            updateDocsHandler.Invoke(result.GetValue(optionalYearOption));
             return Task.CompletedTask;
         }));
 
