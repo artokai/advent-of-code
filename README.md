@@ -3,25 +3,26 @@
 [Advent of Code](https://adventofcode.com) is a yearly Advent calendar of small programming puzzles.
 This repository contains my solutions to the puzzles I've solved so far. The repository does not contain the actual inputs for the puzzles as those should be kept secret and can vary between users.
 
-## Year 2025
+## Year 2026
 
 | Day | Title | Part 1 | Part 2 |
 | --: | :---- | :----- | :----- |
-| 1 | [Secret Entrance](https://adventofcode.com/2025/day/1) | [Part 1](Puzzles/Y2025/D01/PartA.cs) | [Part 2](Puzzles/Y2025/D01/PartB.cs) |
-| 2 | [Gift Shop](https://adventofcode.com/2025/day/2) | [Part 1](Puzzles/Y2025/D02/PartA.cs) | [Part 2](Puzzles/Y2025/D02/PartB.cs) |
-| 3 | [Lobby](https://adventofcode.com/2025/day/3) | [Part 1](Puzzles/Y2025/D03/PartA.cs) | [Part 2](Puzzles/Y2025/D03/PartB.cs) |
-| 4 | [Printing Department](https://adventofcode.com/2025/day/4) | [Part 1](Puzzles/Y2025/D04/PartA.cs) | [Part 2](Puzzles/Y2025/D04/PartB.cs) |
-| 5 | [Cafeteria](https://adventofcode.com/2025/day/5) | [Part 1](Puzzles/Y2025/D05/PartA.cs) | [Part 2](Puzzles/Y2025/D05/PartB.cs) |
-| 6 | [Trash Compactor](https://adventofcode.com/2025/day/6) | [Part 1](Puzzles/Y2025/D06/PartA.cs) | [Part 2](Puzzles/Y2025/D06/PartB.cs) |
-| 7 | [Laboratories](https://adventofcode.com/2025/day/7) | [Part 1](Puzzles/Y2025/D07/PartA.cs) | [Part 2](Puzzles/Y2025/D07/PartB.cs) |
-| 8 | [Playground](https://adventofcode.com/2025/day/8) | [Part 1](Puzzles/Y2025/D08/PartA.cs) | [Part 2](Puzzles/Y2025/D08/PartB.cs) |
-| 9 | [Movie Theater](https://adventofcode.com/2025/day/9) | [Part 1](Puzzles/Y2025/D09/PartA.cs) | [Part 2](Puzzles/Y2025/D09/PartB.cs) |
-| 10 | [Factory](https://adventofcode.com/2025/day/10) | [Part 1](Puzzles/Y2025/D10/PartA.cs) | [Part 2](Puzzles/Y2025/D10/PartB.cs) |
-| 11 | [Reactor](https://adventofcode.com/2025/day/11) | [Part 1](Puzzles/Y2025/D11/PartA.cs) | [Part 2](Puzzles/Y2025/D11/PartB.cs) |
-| 12 | [Christmas Tree Farm](https://adventofcode.com/2025/day/12) | [Part 1](Puzzles/Y2025/D12/PartA.cs) |  |
+| 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [Part 1](Puzzles/Y2026/D01/PartA.cs) | [Part 2](Puzzles/Y2026/D01/PartB.cs) |
+| 2 | [???](https://adventofcode.com/2026/day/2) |  |  |
+| 3 | [???](https://adventofcode.com/2026/day/3) |  |  |
+| 4 | [???](https://adventofcode.com/2026/day/4) |  |  |
+| 5 | [???](https://adventofcode.com/2026/day/5) |  |  |
+| 6 | [???](https://adventofcode.com/2026/day/6) |  |  |
+| 7 | [???](https://adventofcode.com/2026/day/7) |  |  |
+| 8 | [???](https://adventofcode.com/2026/day/8) |  |  |
+| 9 | [???](https://adventofcode.com/2026/day/9) |  |  |
+| 10 | [???](https://adventofcode.com/2026/day/10) |  |  |
+| 11 | [???](https://adventofcode.com/2026/day/11) |  |  |
+| 12 | [???](https://adventofcode.com/2026/day/12) |  |  |
 
 ## All years
 
+- [2026](Puzzles/Y2026/README.md) (1 / 12)
 - [2025](Puzzles/Y2025/README.md) (12 / 12)
 - [2024](Puzzles/Y2024/README.md) (20 / 25)
 - [2018](Puzzles/Y2018/README.md) (14 / 25)
