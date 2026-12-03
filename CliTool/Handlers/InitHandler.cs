@@ -14,7 +14,7 @@ public class InitHandler
 
     public async Task InvokeAsync(int year, int day)
     {
-        var targetFolder = $@"..\Puzzles\Y{year}\D{day:D2}";
+        var targetFolder = Path.Combine("..", "Puzzles", $"Y{year}", $"D{day:D2}");
         if (Directory.Exists(targetFolder))
         {
             throw new CliToolException(
@@ -23,7 +23,7 @@ public class InitHandler
             );
         }
 
-        var templateFolder = $@".\Template";
+        var templateFolder = Path.Combine(".", "Template");
         if (!Directory.Exists(templateFolder))
         {
             throw new CliToolException(

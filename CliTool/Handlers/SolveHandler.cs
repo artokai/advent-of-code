@@ -15,7 +15,7 @@ public class SolveHandler
 
     public async Task InvokeAsync(int year, int day)
     {
-        var targetFolder = Path.GetFullPath($@"..\Puzzles\Y{year}\D{day:D2}");
+        var targetFolder = Path.GetFullPath(Path.Combine("..", "Puzzles", $"Y{year}", $"D{day:D2}"));
 
         if (!Directory.Exists(targetFolder))
         {
@@ -60,6 +60,7 @@ public class SolveHandler
 
     private string? FindPuzzleExecutable(string targetFolder, int year, int day)
     {
+        var isWindows = OperatingSystem.IsWindows();
         var binDebugPath = Path.Combine(targetFolder, "bin", "Debug");
         
         if (!Directory.Exists(binDebugPath))
@@ -68,8 +69,9 @@ public class SolveHandler
         }
 
         var frameworkFolders = Directory.GetDirectories(binDebugPath);
+        var executableName = $"AOC_{year}_{day:D2}" + (isWindows ? ".exe" : "");
         var exePath = frameworkFolders
-            .Select(f => Path.Combine(f, $"AOC_{year}_{day:D2}.exe"))
+            .Select(f => Path.Combine(f, executableName))
             .FirstOrDefault(File.Exists);
 
         return exePath;

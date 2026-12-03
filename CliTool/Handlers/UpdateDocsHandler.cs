@@ -37,7 +37,7 @@ public class UpdateDocsHandler
     private Dictionary<int, Dictionary<int, PuzzleInfo>> GetPuzzles(int? optionalTargetYear = null)
     {
         var years = new Dictionary<int, Dictionary<int, PuzzleInfo>>();
-        var puzzlesPath = Path.GetFullPath(@"..\Puzzles");
+        var puzzlesPath = Path.GetFullPath(Path.Combine("..", "Puzzles"));
         if (!Directory.Exists(puzzlesPath))
         {
             return years;
@@ -174,13 +174,13 @@ public class UpdateDocsHandler
             sb.Append($"| {day} | [{title}](https://adventofcode.com/{year}/day/{day}) | {partA} | {partB} |\n");
         }
 
-        var path = $@"..\Puzzles\Y{year}\README.md";
+        var path = Path.Combine("..", "Puzzles", $"Y{year}", "README.md");
         File.WriteAllText(path, sb.ToString());
     }
 
     private void UpdateReadMe(Dictionary<int, Dictionary<int, PuzzleInfo>> puzzles, int? optionalTargetYear = null)
     {
-        var lines = File.ReadAllLines(@"..\README.md");
+        var lines = File.ReadAllLines(Path.Combine("..", "README.md"));
         var sb = new StringBuilder();
 
         var latestYear = puzzles.Keys.OrderByDescending(year => year).First();
@@ -272,6 +272,6 @@ public class UpdateDocsHandler
             }
         }
 
-        File.WriteAllText(@"..\README.md", sb.ToString(), Encoding.UTF8);
+        File.WriteAllText(Path.Combine("..", "README.md"), sb.ToString(), Encoding.UTF8);
     }
 }
