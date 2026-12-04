@@ -4,7 +4,7 @@
 | --: | :---- | :----- | :----- |
 | 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | [Part 1](D01/PartA.cs) | [Part 2](D01/PartB.cs) |
 | 2 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | [Part 1](D02/PartA.cs) | [Part 2](D02/PartB.cs) |
-| 3 | [???](https://adventofcode.com/2026/day/3) |  |  |
+| 3 | [Foggy Forest](https://adventofcode.com/2026/day/3) | [Part 1](D03/PartA.cs) | [Part 2](D03/PartB.cs) |
 | 4 | [???](https://adventofcode.com/2026/day/4) |  |  |
 | 5 | [???](https://adventofcode.com/2026/day/5) |  |  |
 | 6 | [???](https://adventofcode.com/2026/day/6) |  |  |
