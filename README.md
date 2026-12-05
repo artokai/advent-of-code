@@ -74,11 +74,12 @@ dotnet run -- fetch --year <year> --day <day>
 
 ## Updating documentation
 
-The runner can automatically update the README files for all puzzle solutions.
+The runner can automatically update the README files for puzzle solutions.
+By default it scans all puzzles for all years. To speed it up, pass `--year <year>` to scan only that year's puzzles (data for all other years remain unchanged)
 
 ```
 cd CliTool
-dotnet run -- updatedocs
+dotnet run -- updatedocs --year 2026
 ```
 
 ## Cleaning build artifacts
