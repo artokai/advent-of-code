@@ -7,7 +7,7 @@
 | 3 | [Foggy Forest](https://adventofcode.com/2026/day/3) | [Part 1](D03/PartA.cs) | [Part 2](D03/PartB.cs) |
 | 4 | [Perilous Pier](https://adventofcode.com/2026/day/4) | [Part 1](D04/PartA.cs) | [Part 2](D04/PartB.cs) |
 | 5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | [Part 1](D05/PartA.cs) | [Part 2](D05/PartB.cs) |
-| 6 | [???](https://adventofcode.com/2026/day/6) |  |  |
+| 6 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | [Part 1](D06/PartA.cs) | [Part 2](D06/PartB.cs) |
 | 7 | [???](https://adventofcode.com/2026/day/7) |  |  |
 | 8 | [???](https://adventofcode.com/2026/day/8) |  |  |
 | 9 | [???](https://adventofcode.com/2026/day/9) |  |  |
