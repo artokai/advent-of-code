@@ -8,7 +8,7 @@
 | 4 | [Perilous Pier](https://adventofcode.com/2026/day/4) | [Part 1](D04/PartA.cs) | [Part 2](D04/PartB.cs) |
 | 5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | [Part 1](D05/PartA.cs) | [Part 2](D05/PartB.cs) |
 | 6 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | [Part 1](D06/PartA.cs) | [Part 2](D06/PartB.cs) |
-| 7 | [???](https://adventofcode.com/2026/day/7) |  |  |
+| 7 | [Lava Flows](https://adventofcode.com/2026/day/7) | [Part 1](D07/PartA.cs) | [Part 2](D07/PartB.cs) |
 | 8 | [???](https://adventofcode.com/2026/day/8) |  |  |
 | 9 | [???](https://adventofcode.com/2026/day/9) |  |  |
 | 10 | [???](https://adventofcode.com/2026/day/10) |  |  |

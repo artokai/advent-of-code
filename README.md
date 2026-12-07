@@ -13,7 +13,7 @@ This repository contains my solutions to the puzzles I've solved so far. The rep
 | 4 | [Perilous Pier](https://adventofcode.com/2026/day/4) | [Part 1](Puzzles/Y2026/D04/PartA.cs) | [Part 2](Puzzles/Y2026/D04/PartB.cs) |
 | 5 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | [Part 1](Puzzles/Y2026/D05/PartA.cs) | [Part 2](Puzzles/Y2026/D05/PartB.cs) |
 | 6 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | [Part 1](Puzzles/Y2026/D06/PartA.cs) | [Part 2](Puzzles/Y2026/D06/PartB.cs) |
-| 7 | [???](https://adventofcode.com/2026/day/7) |  |  |
+| 7 | [Lava Flows](https://adventofcode.com/2026/day/7) | [Part 1](Puzzles/Y2026/D07/PartA.cs) | [Part 2](Puzzles/Y2026/D07/PartB.cs) |
 | 8 | [???](https://adventofcode.com/2026/day/8) |  |  |
 | 9 | [???](https://adventofcode.com/2026/day/9) |  |  |
 | 10 | [???](https://adventofcode.com/2026/day/10) |  |  |
@@ -22,7 +22,7 @@ This repository contains my solutions to the puzzles I've solved so far. The rep
 
 ## All years
 
-- [2026](Puzzles/Y2026/README.md) (6 / 12)
+- [2026](Puzzles/Y2026/README.md) (7 / 12)
 - [2025](Puzzles/Y2025/README.md) (12 / 12)
 - [2024](Puzzles/Y2024/README.md) (20 / 25)
 - [2018](Puzzles/Y2018/README.md) (14 / 25)
