@@ -43,6 +43,14 @@ public class Program
         initCommand.Options.Add(dayOption);
         initCommand.SetAction(result => ExecuteAsync(() => initHandler.InvokeAsync(result.GetValue(yearOption), result.GetValue(dayOption))));
 
+        // Setup
+        var setupHandler = new SetupHandler();
+        var setupCommand = new Command(
+            name: "setup",
+            description: "Initialize local development environment"
+        );
+        setupCommand.SetAction(_ => ExecuteAsync(setupHandler.InvokeAsync));
+
         // Fetch
         var fetchHandler = new FetchHandler(configuration);
         var fetchCommand = new Command(
@@ -91,6 +99,7 @@ public class Program
         // Root
         var rootCommand = new RootCommand("Advent of Code CLI Tool");
         rootCommand.Subcommands.Add(initCommand);
+        rootCommand.Subcommands.Add(setupCommand);
         rootCommand.Subcommands.Add(fetchCommand);
         rootCommand.Subcommands.Add(solveCommand);
         rootCommand.Subcommands.Add(updateDocsCommand);

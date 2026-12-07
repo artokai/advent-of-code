@@ -13,6 +13,11 @@ obj/
 bin/
 publish/
 
+# Locally downloaded NuGet packages
+LocalNugetPackages/*
+!LocalNugetPackages/README.md
+!LocalNugetPackages/packages.json
+
 # Log files
 *.log
 

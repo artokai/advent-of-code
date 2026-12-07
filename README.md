@@ -30,6 +30,17 @@ This repository contains my solutions to the puzzles I've solved so far. The rep
 - [2016](Puzzles/Y2016/README.md) (25 / 25)
 - [2015](Puzzles/Y2015/README.md) (25 / 25)
 
+## Preparing local NuGet packages
+
+Before restoring projects that use the local NuGet feed (for example Z3), initialize the repository once:
+
+```
+cd CliTool
+dotnet run -- setup
+```
+
+This downloads the required packages from GitHub Releases to `LocalNugetPackages/`. Run the command again when package versions change; add new release packages to [LocalNugetPackages/packages.json](LocalNugetPackages/packages.json).
+
 ## Solving a puzzle
 
 The solution includes a runner, which can be used to solve a puzzle for a certain day.
