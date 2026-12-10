@@ -11,6 +11,6 @@
 | 7 | [Lava Flows](https://adventofcode.com/2026/day/7) | [Part 1](D07/PartA.cs) | [Part 2](D07/PartB.cs) |
 | 8 | [Word Pass](https://adventofcode.com/2026/day/8) | [Part 1](D08/PartA.cs) | [Part 2](D08/PartB.cs) |
 | 9 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | [Part 1](D09/PartA.cs) | [Part 2](D09/PartB.cs) |
-| 10 | [???](https://adventofcode.com/2026/day/10) |  |  |
+| 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | [Part 1](D10/PartA.cs) | [Part 2](D10/PartB.cs) |
 | 11 | [???](https://adventofcode.com/2026/day/11) |  |  |
 | 12 | [???](https://adventofcode.com/2026/day/12) |  |  |
