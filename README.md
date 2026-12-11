@@ -17,12 +17,12 @@ This repository contains my solutions to the puzzles I've solved so far. The rep
 | 8 | [Word Pass](https://adventofcode.com/2026/day/8) | [Part 1](Puzzles/Y2026/D08/PartA.cs) | [Part 2](Puzzles/Y2026/D08/PartB.cs) |
 | 9 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | [Part 1](Puzzles/Y2026/D09/PartA.cs) | [Part 2](Puzzles/Y2026/D09/PartB.cs) |
 | 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | [Part 1](Puzzles/Y2026/D10/PartA.cs) | [Part 2](Puzzles/Y2026/D10/PartB.cs) |
-| 11 | [???](https://adventofcode.com/2026/day/11) |  |  |
+| 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | [Part 1](Puzzles/Y2026/D11/PartA.cs) | [Part 2](Puzzles/Y2026/D11/PartB.cs) |
 | 12 | [???](https://adventofcode.com/2026/day/12) |  |  |
 
 ## All years
 
-- [2026](Puzzles/Y2026/README.md) (10 / 12)
+- [2026](Puzzles/Y2026/README.md) (11 / 12)
 - [2025](Puzzles/Y2025/README.md) (12 / 12)
 - [2024](Puzzles/Y2024/README.md) (20 / 25)
 - [2018](Puzzles/Y2018/README.md) (14 / 25)
