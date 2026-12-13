@@ -247,7 +247,7 @@ public class UpdateDocsHandler
                 // Update our new statistic based on old values if we skipped scanning all years
                 foreach (var oldStatistic in oldStatistics)
                 {
-                    if (!optionalTargetYear.HasValue || oldStatistic.Key != optionalTargetYear.Value)
+                    if (optionalTargetYear.HasValue && oldStatistic.Key != optionalTargetYear.Value)
                     {
                         yearStatistics[oldStatistic.Key] = oldStatistic.Value;
                     }
